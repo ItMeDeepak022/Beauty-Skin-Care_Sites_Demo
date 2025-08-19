@@ -36,7 +36,7 @@ header{
  width:50%;
  height: 100vh;
   color: white;
-  background-color:black;
+  background-color:grey;
   position: absolute;
   top: 0px;
   left: -100%;
@@ -44,7 +44,7 @@ header{
   
 }
 .Sliders>h4{
-  font-size: 25px;
+  font-size: 23px;
   padding:20px 10px;
 }
 .Sliders>ul{
